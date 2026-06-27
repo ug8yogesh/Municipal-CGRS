@@ -56,7 +56,7 @@ Municipal-CGRS is a role-based grievance management platform that enables citize
 ![Department Head Dashboard](screenshots/departmenthead_dashboard.jpeg)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/admin_dashboard.jpeg)
+![Admin Dashboard](screenshots/Admin_dashboard.jpeg)
 
 ---
 
