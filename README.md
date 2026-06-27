@@ -8,7 +8,8 @@
 A full-stack web application that enables citizens to register complaints and track their resolution through a structured workflow involving municipal staff across multiple departments.
 
 **Live Demo:** [municipal-cgrs.vercel.app](https://municipal-cgrs.vercel.app)  
-**Backend API:** [municipal-cgrs.onrender.com](https://municipal-cgrs.onrender.com)
+**Backend API:** [municipal-cgrs.onrender.com](https://municipal-cgrs.onrender.com)  
+**GitHub Repository:** [Municipal-CGRS](https://github.com/ug8yogesh/Municipal-CGRS)
 
 ---
 
@@ -204,12 +205,14 @@ npm run dev
 ```bash
 cd frontend
 cp .env.example .env
-# Set VITE_API_URL=https://municipal-cgrs.onrender.com/api
+# Set # Local Development
+VITE_API_URL=http://localhost:5000/api
+
+# Production
+# VITE_API_URL=https://municipal-cgrs.onrender.com/api
 npm install
 npm run dev
 ```
-
-### Seed Admin
 
 ### Development Admin Account
 
@@ -219,7 +222,12 @@ Generate a development admin account using:
 npm run seed:admin
 ```
 
-Default credentials are intentionally omitted from the public repository for security reasons.
+A demo admin account is provided for evaluation purposes only.
+Change all credentials before production deployment.
+
+> **Demo Access**
+> - **Employee ID:** `ADM001`
+> - **Password:** `Admin@123`
 
 ---
 
@@ -238,7 +246,11 @@ CLIENT_URL=https://municipal-cgrs.vercel.app
 ### Frontend (`frontend/.env`)
 
 ```env
-VITE_API_URL=https://municipal-cgrs.onrender.com/api
+# Local Development
+VITE_API_URL=http://localhost:5000/api
+
+# Production
+# VITE_API_URL=https://municipal-cgrs.onrender.com/api
 ```
 
 ---
